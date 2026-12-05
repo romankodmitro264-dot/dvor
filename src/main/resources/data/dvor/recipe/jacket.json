@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "B B",
+    "BWB",
+    "BBB"
+  ],
+  "key": {
+    "B": "minecraft:blue_wool",
+    "W": "minecraft:white_wool"
+  },
+  "result": {
+    "id": "dvor:jacket",
+    "count": 1
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "dvor:block/bench"
+    }
+  }
+}

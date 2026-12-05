@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "dvor",
+  "version": "0.1.0",
+  "name": "Двор",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.dvor.DvorMod"
+    ],
+    "client": [
+      "com.example.dvor.DvorClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

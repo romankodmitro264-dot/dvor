@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:sunflower"
+  ],
+  "result": {
+    "id": "dvor:seeds",
+    "count": 8
+  }
+}

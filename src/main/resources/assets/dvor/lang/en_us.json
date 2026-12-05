@@ -1,0 +1,14 @@
+{
+  "item.dvor.hat": "Rooster Hat",
+  "item.dvor.jacket": "Track Jacket",
+  "item.dvor.pants": "Track Pants",
+  "item.dvor.seeds": "Sunflower Seeds",
+  "block.dvor.bench": "Yard Bench",
+  "block.dvor.turnik": "Pull-up Bar",
+  "item.dvor.bat": "Bat",
+  "item.dvor.pipe": "Pipe",
+  "item.dvor.svoi_spawn_egg": "Own Guy Spawn Egg",
+  "item.dvor.chuzhie_spawn_egg": "Rival Spawn Egg",
+  "entity.dvor.svoi": "Own Guy",
+  "entity.dvor.chuzhie": "Rival"
+}

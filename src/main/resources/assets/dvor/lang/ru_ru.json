@@ -1,0 +1,14 @@
+{
+  "item.dvor.hat": "Шапка-петушок",
+  "item.dvor.jacket": "Спортивная куртка",
+  "item.dvor.pants": "Спортивные штаны",
+  "item.dvor.seeds": "Семечки",
+  "block.dvor.bench": "Дворовая лавочка",
+  "block.dvor.turnik": "Турник",
+  "item.dvor.bat": "Бита",
+  "item.dvor.pipe": "Труба",
+  "item.dvor.svoi_spawn_egg": "Яйцо: свой пацан",
+  "item.dvor.chuzhie_spawn_egg": "Яйцо: чужой пацан",
+  "entity.dvor.svoi": "Свой пацан",
+  "entity.dvor.chuzhie": "Чужой пацан"
+}
